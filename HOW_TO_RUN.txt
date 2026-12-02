@@ -1,0 +1,23 @@
+Clinic One on XAMPP
+===================
+1. Start Apache and MySQL in the XAMPP Control Panel.
+2. Copy this whole "clinic" folder into C:\xampp\htdocs\
+   (it becomes C:\xampp\htdocs\clinic).
+3. Open http://localhost/phpmyadmin
+   - Click the Import tab
+   - Choose database.sql from this folder
+   - Click Import (it creates the database clinic_db)
+4. Open http://localhost/clinic/install.php once to create the demo logins.
+   Then delete install.php.
+5. Open http://localhost/clinic/duty.php (public page)
+   or http://localhost/clinic/login.php
+
+Demo logins
+  Front desk : staff     / staff123
+  Doctor     : drsantos  / doctor123
+  Midwife    : midwife   / midwife123
+  Patient    : create your own on the Create account page
+
+If your MySQL root user has a password, create config.local.php next to config.php:
+  <?php define('DB_PASS','your-password');
+Change the demo passwords before using the system for real.
